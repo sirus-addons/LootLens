@@ -1,0 +1,16 @@
+## Interface: 50400
+## X-SIRUS-VERSION: 1
+## Title: LootLens
+## Author: Sirus
+## Notes: История розыгрышей добычи, участники и результаты бросков. Открыть командой /lootlens
+## Version: 1.0.0
+## SavedVariables: LootLensDB
+
+Libs\LibStub\LibStub.lua
+Libs\CallbackHandler-1.0\CallbackHandler-1.0.lua
+Libs\LibDataBroker-1.1\LibDataBroker-1.1.lua
+Libs\LibDBIcon-1.0\LibDBIcon-1.0.lua
+
+Core.lua
+Frame.lua
+Options.lua

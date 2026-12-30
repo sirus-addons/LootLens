@@ -1,5 +1,5 @@
-name:
+name: LootLens
 description: README.md
 version: 1
-category:
-directories: []
+category: 14
+directories: ["LootLens"]
